@@ -62,4 +62,11 @@ else
         position = "auto-center-left",
         scale = 1,
     })
+
+    hl.config({
+        render = {
+            non_shader_cm = 0
+        }
+    })
+
 end

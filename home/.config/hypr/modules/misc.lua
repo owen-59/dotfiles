@@ -14,4 +14,7 @@ hl.config({
     gestures = {
         workspace_swipe_use_r = true,
     },
+    xwayland = {
+      force_zero_scaling = true
+    }
 })
