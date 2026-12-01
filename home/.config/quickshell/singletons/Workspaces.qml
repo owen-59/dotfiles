@@ -29,13 +29,15 @@ Singleton {
                 let ws = []
                 let highest = monitorsCount == 1 ? 1 : 6 
                 let lowest = -1
-                JSON.parse(text).forEach((w) => {
+                JSON.parse(text)
+                  .filter((w) => w.type == "normal")
+                  .forEach((w) => {
                     ws.push({
                         "id": w.id,
                         "window": w.lastwindowtitle,
                         "monitor": w.monitor
                     })
-                    if (w.id > highest) highest = w.id
+                if (w.id > highest) highest = w.id
                 })
                 for (let i = 1; i <= highest; i++) {
                     if (!ws.some((w) => w.id === i))

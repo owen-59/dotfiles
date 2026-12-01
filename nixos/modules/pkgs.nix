@@ -102,5 +102,6 @@
         aseprite
         texstudio
         texliveFull
+        halloy
     ];
 }

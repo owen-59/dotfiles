@@ -1,0 +1,32 @@
+[actions.buffer]
+click_channel_name = "replace-pane"
+click_highlight = "replace-pane"
+click_nickname = "replace-pane"
+join_channel = "replace-pane"
+open_internal = "replace-pane"
+message_channel = "replace-pane"
+message_user = "replace-pane"
+
+[actions.sidebar]
+buffer = "replace-pane"
+
+[keyboard]
+cycle_previous_buffer = ["ctrl+b", "ctrl+shift+tab"]
+cycle_next_buffer = ["ctrl+n", "ctrl+tab"]
+
+scroll_up_page = ["pageup", "alt+pageup"]
+scroll_down_page = ["pagedown", "alt+pagedown"]
+
+
+[servers.liberachat]
+nickname = "halloy7919"
+server = "irc.libera.chat"
+channels = ["#halloy"]
+
+[servers.frijoles]
+nickname = "owen59"
+server = "irc.odo59.com"
+port = 6668
+use_tls = false
+username = "owen59/frijoles"
+password_file = "~/.config/halloy/password"
