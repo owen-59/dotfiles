@@ -13,3 +13,8 @@ hl.config({
         },
     }
 })
+
+hl.device({
+  name = "logitech-usb-receiver-mouse",
+  sensitivity = 0.8 
+})
